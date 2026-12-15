@@ -28,7 +28,7 @@ that blooms around the same time
 - Full sun (approx. 8–10 hours of sun daily)
 
 ### General Growth Habit
-- Moderately vigorous and sturdy, tends to bear fruit every other year 
+- Moderately vigorous and sturdy, biennial, tends to bear fruit every other year 
 but has heavy crops when it does.
 
 ### Overall Disease Resistance Rating
