@@ -68,7 +68,7 @@ encases a central core with a few black-brown seeds.
 -
 
 ### Illustrations and/or Photos
-![SeckelPear]([https://www.starkbros.com/images/dynamic/1611.jpg](https://www.starkbros.com/images/dynamic/1611.jpg))
+![SeckelPear](https://waflernursery.com/wp-content/uploads/2025/01/seckel-pear.jpg)
 
 ### History
 - The history of the Seckel pear is somewhat contentious. It was said to have been named 
@@ -114,5 +114,5 @@ coconut milk, sugar, and wasabi paste to create a type of pear “sushi.”
 
 * https://silvercreeknursery.ca/products/seckel-pear?srsltid=AY6E962eaH1BRCQcHx-RCoFZGlty-7dtBe7ajJ_l7xfGiM8QKTZtO4UE
 * https://specialtyproduce.com/produce/Seckel_Pears_6582.php
-* Image: https://www.starkbros.com/images/dynamic/1611.jpg
+* Image: https://waflernursery.com/wp-content/uploads/2025/01/seckel-pear.jpg
 * Image: https://silvercreeknursery.ca/cdn/shop/files/IMG_20230929_131501224_HDR.jpg?v=1755781656&width=750
