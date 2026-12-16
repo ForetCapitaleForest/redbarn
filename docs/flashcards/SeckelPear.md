@@ -68,7 +68,7 @@ encases a central core with a few black-brown seeds.
 -
 
 ### Illustrations and/or Photos
-- ![SeckelPear](https://www.starkbros.com/images/dynamic/1611.jpg)
+![SeckelPear](https://www.starkbros.com/images/dynamic/1611.jpg)
 
 ### History
 - The history of the Seckel pear is somewhat contentious. It was said to have been named 
