@@ -1,6 +1,6 @@
 # Rouville Apple
 
-*Photo to be added*
+![RouvilleApple](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnNmE083Tmpq-CIf9roVjHqgIypE7Lvs46U5kRWJrjyA&s)
 
 ---
 
@@ -116,3 +116,4 @@ an aromatic jelly and is used in juice and sauce.
 * https://www.cooksinfo.com/rouville-apple
 * https://www.orangepippin.com/varieties/apples/rouville
 * https://www.academia.edu/11802343/New_hardy_apple_selections_from_the_Quebec_apple_breeding_program
+* Image: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnNmE083Tmpq-CIf9roVjHqgIypE7Lvs46U5kRWJrjyA&s
