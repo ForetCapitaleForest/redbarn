@@ -1,6 +1,6 @@
 # Frostbite Apple (MN 447)
 
-*Insert image here*
+![FrostbiteApple](https://res.cloudinary.com/fedcloud/image/upload/w_1200,h_1200,f_auto,c_limit/fedcoseeds.com/trees/trees_images/7871_2.jpg?1726003484200805)
 
 ---
 
@@ -111,3 +111,4 @@ Minnesota's cold-hardy apple breeding program for over a century.
 * https://fedcoseeds.com/trees/frostbite-apple-7226
 * https://pomiferous.com/applebyname/mn-447-id-4337
 * https://www.naturehills.com/frostbite-apple
+* Image: https://res.cloudinary.com/fedcloud/image/upload/w_1200,h_1200,f_auto,c_limit/fedcoseeds.com/trees/trees_images/7871_2.jpg?1726003484200805
